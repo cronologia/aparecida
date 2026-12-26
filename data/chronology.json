@@ -108,6 +108,7 @@
   ],
   "events": [
     {
+      "id": "conselho-ultramarino-names-dom-pedro-de-almeida",
       "year": 1716,
       "date": "1716-12-22",
       "dateVerified": true,
@@ -119,6 +120,7 @@
       ]
     },
     {
+      "id": "reported-three-fishermen-net-a-headless-image",
       "year": 1717,
       "date": "1717-10",
       "dateVerified": false,
@@ -133,6 +135,7 @@
       ]
     },
     {
+      "id": "image-passes-from-the-pedroso-household",
       "year": 1732,
       "date": "c. 1732",
       "dateVerified": false,
@@ -146,6 +149,7 @@
       ]
     },
     {
+      "id": "vicar-jose-alves-vilela-reports-the-cult",
       "year": 1743,
       "date": "1743",
       "dateVerified": false,
@@ -160,6 +164,7 @@
       ]
     },
     {
+      "id": "first-chapel-is-blessed-on-the-morro",
       "year": 1745,
       "date": "1745-07-26",
       "dateVerified": true,
@@ -173,6 +178,7 @@
       ]
     },
     {
+      "id": "earliest-surviving-account",
       "year": 1757,
       "date": "1757-08",
       "dateVerified": true,
@@ -186,6 +192,7 @@
       ]
     },
     {
+      "id": "construction-of-a-larger-church",
       "year": 1834,
       "date": "1834",
       "dateVerified": false,
@@ -218,6 +225,7 @@
       ]
     },
     {
+      "id": "princess-isabels-first-visit",
       "year": 1868,
       "date": "1868-12-08",
       "dateVerified": false,
@@ -232,6 +240,7 @@
       ]
     },
     {
+      "id": "princess-isabels-gold-crown-for-the-image",
       "year": 1888,
       "date": "1888-11-06",
       "dateVerified": false,
@@ -271,6 +280,7 @@
       ]
     },
     {
+      "id": "new-church",
       "year": 1888,
       "date": "1888",
       "dateVerified": false,
@@ -285,6 +295,7 @@
       ]
     },
     {
+      "id": "redemptorist-missionaries-take-charge",
       "year": 1894,
       "date": "1894-10-28",
       "dateVerified": true,
@@ -297,6 +308,7 @@
       ]
     },
     {
+      "id": "brazilian-episcopate-petitions-for-a-canonical",
       "year": 1901,
       "date": "1901",
       "dateVerified": true,
@@ -309,6 +321,7 @@
       ]
     },
     {
+      "id": "coronation-is-granted-by-the-chapter",
       "year": 1903,
       "date": "1903-12-21",
       "dateVerified": false,
@@ -322,6 +335,7 @@
       ]
     },
     {
+      "id": "canonical-coronation-of-the-image",
       "year": 1904,
       "date": "1904-09-08",
       "dateVerified": true,
@@ -334,6 +348,7 @@
       ]
     },
     {
+      "id": "pius-x-grants-the-old-church-the-title-of-minor",
       "year": 1908,
       "date": "1908-04-29",
       "dateVerified": true,
@@ -346,6 +361,7 @@
       ]
     },
     {
+      "id": "pius-xi-declares-aparecida-patroness-of-brazil",
       "year": 1930,
       "date": "1930-07-16",
       "dateVerified": true,
@@ -361,6 +377,7 @@
       ]
     },
     {
+      "id": "brazil-is-solemnly-consecrated-to-its-patroness",
       "year": 1931,
       "date": "1931-05-31",
       "dateVerified": true,
@@ -373,6 +390,7 @@
       ]
     },
     {
+      "id": "foundation-stone-of-the-new-basilica",
       "year": 1946,
       "date": "1946-09-10",
       "dateVerified": true,
@@ -385,6 +403,7 @@
       ]
     },
     {
+      "id": "effective-construction-of-the-new-basilica",
       "year": 1955,
       "date": "1955-11-11",
       "dateVerified": true,
@@ -398,6 +417,7 @@
       ]
     },
     {
+      "id": "pius-xii-erects-the-archdiocese-of-aparecida",
       "year": 1958,
       "date": "1958-04-19",
       "dateVerified": true,
@@ -410,6 +430,7 @@
       ]
     },
     {
+      "id": "first-resident-archbishop",
       "year": 1964,
       "date": "1964-04-18",
       "dateVerified": true,
@@ -421,6 +442,7 @@
       ]
     },
     {
+      "id": "golden-rose-no-1",
       "year": 1967,
       "date": "1967-08-15",
       "dateVerified": false,
@@ -435,6 +457,7 @@
       ]
     },
     {
+      "id": "image-is-seized-and-shattered",
       "year": 1978,
       "date": "1978-05-16",
       "dateVerified": true,
@@ -447,6 +470,7 @@
       ]
     },
     {
+      "id": "restoration-at-masp-is-completed",
       "year": 1978,
       "date": "1978-07-31",
       "dateVerified": true,
@@ -459,6 +483,7 @@
       ]
     },
     {
+      "id": "law-6-802-1980-makes-12-october-a-holiday",
       "year": 1980,
       "date": "1980-06-30",
       "dateVerified": true,
@@ -470,6 +495,7 @@
       ]
     },
     {
+      "id": "john-paul-ii-consecrates-the-new-basilica",
       "year": 1980,
       "date": "1980-07-04",
       "dateVerified": true,
@@ -482,6 +508,7 @@
       ]
     },
     {
+      "id": "cnbb-declares-the-basilica-the-national-shrine",
       "year": 1984,
       "date": "1983 or 1984",
       "dateVerified": false,
@@ -495,6 +522,7 @@
       ]
     },
     {
+      "id": "benedict-xvi-at-aparecida",
       "year": 2007,
       "date": "2007-05-13",
       "dateVerified": true,
@@ -509,6 +537,7 @@
       ]
     },
     {
+      "id": "francis-celebrates-mass-at-the-shrine-during",
       "year": 2013,
       "date": "2013-07-24",
       "dateVerified": true,
@@ -521,6 +550,7 @@
       ]
     },
     {
+      "id": "new-basilica-becomes-the-cathedral",
       "year": 2016,
       "date": "2016-11",
       "dateVerified": false,
@@ -533,6 +563,7 @@
       ]
     },
     {
+      "id": "golden-rose-no-3",
       "year": 2017,
       "date": "2017-10-09",
       "dateVerified": true,
@@ -545,6 +576,7 @@
       ]
     },
     {
+      "id": "tercentenary-franciss-video-message-to-brazil",
       "year": 2017,
       "date": "2017-10-12",
       "dateVerified": true,
@@ -559,6 +591,7 @@
   ],
   "figures": [
     {
+      "id": "domingos-martins-garcia-joao-alves-and-filipe",
       "name": "Domingos Martins Garcia, João Alves and Filipe Pedroso",
       "role": "The three fishermen of Guaratinguetá to whom the reported finding of 1717 is attributed — João Alves credited with netting the image, Filipe Pedroso's family its first custodians for some fifteen years. Attestation caveat: they are named only in the 1757 Livro do Tombo account, written forty years after the event; Brustoloni (1979) verified their existence in Guaratinguetá baptism and marriage registers, per Lopes. Their existence is documented; the fishing episode is the reported tradition",
       "country": "Brazil",
@@ -569,6 +602,7 @@
       ]
     },
     {
+      "id": "pe-joao-de-morais-e-aguiar",
       "name": "Pe. João de Morais e Aguiar",
       "role": "Vicar of Guaratinguetá; author of the 'Notícia da Aparição da Imagem da Senhora' (August 1757) in the parish's Primeiro Livro do Tombo — the earliest surviving continuous account of the finding, and the text every later telling depends on",
       "country": "Brazil",
@@ -577,6 +611,7 @@
       ]
     },
     {
+      "id": "pe-jose-alves-vilela",
       "name": "Pe. José Alves Vilela",
       "role": "Vicar of Guaratinguetá; builder of the first chapel, blessed 26 July 1745; associated in parts of the secondary literature with a 1743 report to episcopal authority on the cult — an attribution tangled with the 1757 text and not resolved here",
       "country": "Brazil",
@@ -587,6 +622,7 @@
       ]
     },
     {
+      "id": "frei-agostinho-de-jesus",
       "name": "Frei Agostinho de Jesus",
       "role": "Benedictine sculptor of colonial São Paulo to whom tradition attributes the image. Attribution studies (Pedro de Oliveira Ribeiro Netto, 1967/1970; Brustoloni, 1979) point to a Paulista workshop; the attribution to Frei Agostinho specifically lacks consensus, and the dataset records it as tradition",
       "country": "Brazil",
@@ -596,6 +632,7 @@
       ]
     },
     {
+      "id": "princess-isabel",
       "name": "Princess Isabel",
       "role": "Heiress to the Brazilian throne; visited the shrine in 1868 and on a second occasion dated 1884 or 1888. The crown used in the 1904 canonical coronation is said to be her gift, but the accounts disagree on the date and Santos found no document attesting it",
       "dates": "1846–1921",
@@ -608,6 +645,7 @@
       ]
     },
     {
+      "id": "cardinal-sebastiao-leme",
       "name": "Cardinal Sebastião Leme",
       "role": "Archbishop of Rio de Janeiro; proposed the patroness title at the September 1929 Marian Congress (per the Santuário's account), obtained the decree of Pius XI of 16 July 1930, and presided over the solemn consecration of Brazil to the Patroness in Rio on 31 May 1931",
       "dates": "1882–1942",
@@ -619,6 +657,7 @@
       ]
     },
     {
+      "id": "cardinal-carlos-carmelo-de-vasconcelos-motta",
       "name": "Cardinal Carlos Carmelo de Vasconcelos Motta",
       "role": "First resident Archbishop of Aparecida, appointed 18 April 1964 after the see — erected directly as an archdiocese in 1958 — had been under apostolic administration; governed until 1982",
       "country": "Brazil",
@@ -627,6 +666,7 @@
       ]
     },
     {
+      "id": "benedito-calixto-de-jesus-neto",
       "name": "Benedito Calixto de Jesus Neto",
       "role": "Architect of the new basilica, designed in the mid-1950s and under effective construction from 11 November 1955; grandson and namesake of the painter Benedito Calixto",
       "country": "Brazil",
@@ -636,6 +676,7 @@
       ]
     },
     {
+      "id": "maria-helena-chartuni",
       "name": "Maria Helena Chartuni",
       "role": "Head of the restoration department of the Museu de Arte de São Paulo (MASP); restored the shattered image between 28 June and 31 July 1978, under director Pietro Maria Bardi — a documented museum restoration, and the best-sourced individual act in this chronology",
       "country": "Brazil",
@@ -644,6 +685,7 @@
       ]
     },
     {
+      "id": "pe-julio-j-brustoloni-cssr",
       "name": "Pe. Júlio J. Brustoloni, CSsR",
       "role": "Redemptorist historian of the shrine; his 'A Senhora da Conceição Aparecida: História da Imagem, da Capela e das Romarias' (1979) is the scholarly baseline for the 1717 dating — correcting the 1757 account's '1719, more or less' from the Count of Assumar's itinerary — and for the documentation of the fishermen in parish registers. He is nearly every secondary account's ultimate source, and consulting his book directly is this project's open task",
       "country": "Brazil",
@@ -765,6 +807,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "a12-historia-1717",
