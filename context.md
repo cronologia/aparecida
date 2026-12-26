@@ -86,9 +86,10 @@ phenomena*; the finding of a man-made image is not one (`ddf-norms-2024`; the
 - No day attested for the finding; year inferred (see above). The 1717 event
   is `dateVerified: false` with the full dating honesty in its `dateNote`.
 - 1743 vs 1757 earliest-text attribution (see above).
-- 1904 document trail: Chapter-of-St-Peter's grant, 1901 petition details,
-  who presided vs who crowned, and President Rodrigues Alves's presence all
-  rest on devotional accounts — A12-only items labeled official-devotional.
+- 1904 document trail: AAS 23 (1931), pp. 7–8 confirms that the crowning was by
+  decree of the Vatican Chapter; the day of the 1903 grant is A12-only. The
+  1901 petition details, who presided vs who crowned, and President Rodrigues
+  Alves's presence rest on devotional accounts, labeled official-devotional.
 - **1983 vs 1984** National Shrine declaration (shrine's page vs most
   secondaries); no primary CNBB act located online.
 - Golden rose no. 1 logistics (15 Aug 1967 delivery, legate) are A12-only.
