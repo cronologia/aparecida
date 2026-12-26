@@ -6,8 +6,8 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/aparecida/",
-    "lastUpdated": "2026-08-11",
-    "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). There is no apparition in this case and no discernment judgment anywhere in it: what was found in 1717 was a statue, the finding is recorded here as a REPORTED event, and every subsequent Church act — coronation, basilica titles, the patronage decree, golden roses, consecrations — honours or regulates a devotion rather than adjudicating an event; honours are not findings, and this dataset never adds them up into one. The dating is carried honestly: the earliest surviving continuous account of the finding was written in August 1757, some forty years after the event, and opens 'No ano de 1719, pouco mais ou menos' ('in the year 1719, more or less'); the year 1717 is a historians' inference from the documented October 1717 passage of the Count of Assumar through Guaratinguetá, and no source attests a day — 12 October is a twentieth-century liturgical and civil convention. Several items — the 1901 petition details, the 1903 coronation grant, the 1967 golden-rose logistics, the foundation-stone story — rest on the Santuário's own media operation (A12) alone; A12 material is labeled official-devotional wherever cited. The text of the 16 July 1930 patronage decree is held offline in the Aparecida curia archive and no online primary text has been located. The CNBB's National Shrine declaration is dated 1984 by most secondaries and 1983 by the shrine's own page, and the dataset records the disagreement instead of resolving it. Contested size claims ('largest Marian shrine in the world') are attributed, never asserted. Single-source dates are flagged with a ? mark. Corrections against primary sources are welcome.",
+    "lastUpdated": "2026-12-26",
+    "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). No apparition is reported in this case: what was found in 1717 was a statue, the finding is recorded here as a REPORTED event, and every subsequent Church act — coronation, basilica titles, the patronage decree, golden roses, consecrations — honours or regulates a devotion rather than adjudicating an event; honours are not findings, and this dataset never adds them up into one. The earliest account does report prodigies around the image, with witnesses in a 'summary without sentence'; no judgment on them was found in the sources read here. The dating is carried honestly: the earliest surviving continuous account of the finding was written in August 1757, some forty years after the event, and opens 'No ano de 1719, pouco mais ou menos' ('in the year 1719, more or less'); the year 1717 is a historians' inference from the documented October 1717 passage of the Count of Assumar through Guaratinguetá, and no source attests a day — 12 October is a twentieth-century liturgical and civil convention. Several items — the 1901 petition details, the exact date of the 1903 coronation grant, the 1967 golden-rose logistics, the foundation-stone story — rest on the Santuário's own media operation (A12) alone; A12 material is labeled official-devotional wherever cited. The text of the 16 July 1930 patronage decree, an apostolic letter of Pius XI, is published in Acta Apostolicae Sedis 23 (1931), pp. 7–8. The CNBB's National Shrine declaration is dated 1984 by most secondaries and 1983 by the shrine's own page, and the dataset records the disagreement instead of resolving it. Contested size claims ('largest Marian shrine in the world') are attributed, never asserted. Single-source dates are flagged with a ? mark. Corrections against primary sources are welcome.",
     "vizChips": [
       {
         "href": "#chronology",
@@ -18,11 +18,12 @@
   "facts": [
     {
       "label": "What it is",
-      "value": "A Brazilian Marian devotion centred on a small terracotta image of Our Lady of the Conception, reportedly netted from the Paraíba do Sul river at Guaratinguetá (São Paulo) in 1717. 'Aparecida' — 'she who appeared' — names the image, not a vision: nothing in this case was ever reported as an apparition. The image has been principal Patroness of Brazil since 1930 and is kept at the national shrine in the city that grew around it.",
+      "value": "A Brazilian Marian devotion centred on a small terracotta image of Our Lady of the Conception, reportedly netted from the Paraíba do Sul river at Guaratinguetá (São Paulo) in 1717. 'Aparecida' — 'she who appeared' — names the image, not a vision: the earliest surviving account reports no vision of Mary. The image has been principal Patroness of Brazil since 1930 and is kept at the national shrine in the city that grew around it.",
       "sources": [
         "souza-annales-2017",
         "a12-historia-1717",
-        "wiki-ns-aparecida"
+        "wiki-ns-aparecida",
+        "gazeta-relato"
       ]
     },
     {
@@ -45,7 +46,7 @@
     },
     {
       "label": "The dating",
-      "value": "The 1757 account itself opens 'No ano de 1719, pouco mais ou menos' — 'in the year 1719, more or less'. The year 1717 is a historians' correction, fixed by the shrine's historian Pe. Júlio Brustoloni CSsR from the documented passage of the Count of Assumar through Guaratinguetá in October 1717. No day is attested in any source: the shrine says 'second fortnight of October', Souza (citing Pasin) says 17 October, and the feast date of 12 October is a twentieth-century convention.",
+      "value": "The 1757 account itself opens 'No ano de 1719, pouco mais ou menos' — 'in the year 1719, more or less'. The year 1717 is a historians' correction, fixed by the shrine's historian Pe. Júlio Brustoloni CSsR from the documented passage of the Count of Assumar through Guaratinguetá in October 1717. No day is attested in any source: the shrine says 'second fortnight of October', Souza says 17 October without citing a source for the day, and the feast date of 12 October is a twentieth-century convention.",
       "sources": [
         "gazeta-relato",
         "lopes-anpuh-2016",
@@ -62,10 +63,11 @@
     },
     {
       "label": "The honours",
-      "value": "Canonical coronation (8 September 1904); the title of minor basilica for the old church (1908, the first in Brazil); principal Patroness of Brazil by decree of Pius XI (16 July 1930); three papal golden roses (1967, 2007, 2017); consecration of the new basilica by John Paul II (4 July 1980). Every one of these acts honours or regulates the devotion — an image, a church, a nation's patronage — and none of them adjudicates any event.",
+      "value": "Canonical coronation (8 September 1904); the title of minor basilica for the old church (1908); principal Patroness of Brazil by decree of Pius XI (16 July 1930); three papal golden roses (1967, 2007, 2017); consecration of the new basilica by John Paul II (4 July 1980). Every one of these acts honours or regulates the devotion — an image, a church, a nation's patronage — and none of them adjudicates any event.",
       "sources": [
         "a12-historia-1900",
         "souza-annales-2017",
+        "aas-23-1931",
         "cnbb-rosa-2017",
         "jpii-1980-homily"
       ]
@@ -88,15 +90,16 @@
     },
     {
       "label": "The new basilica",
-      "value": "Designed by Benedito Calixto de Jesus Neto; effective construction from 11 November 1955; a Greek cross of 188 × 183 m with a 70 m dome and a 109 m tower, about 23,000 m² of interior and a capacity of 30,000. Consecrated by John Paul II on 4 July 1980 and made cathedral of the archdiocese in November 2016. The Santuário describes itself as 'the largest shrine in the world dedicated to Mary' and Wikipédia-pt calls it the second-largest church in the world after St Peter's — both are attributed, contested metrics, never asserted here.",
+      "value": "Designed by Benedito Calixto de Jesus Neto; effective construction from 11 November 1955; a Greek cross with a 70 m dome. Its size is reported differently: Wikipédia-pt gives 188 × 183 m, a 109 m tower, about 23,000 m² of interior and room for more than 30,000 people; Souza gives 173 × 168 m and 45,000 people. Consecrated by John Paul II on 4 July 1980 and made cathedral of the archdiocese in November 2016. The Santuário describes itself as 'the largest shrine in the world dedicated to Mary' and Wikipédia-pt calls it the second-largest church in the world after St Peter's — both are attributed, contested metrics, never asserted here.",
       "sources": [
         "wiki-catedral-basilica",
-        "a12-santuario-construcao"
+        "a12-santuario-construcao",
+        "souza-annales-2017"
       ]
     },
     {
       "label": "The 1978 breakage",
-      "value": "On 16 May 1978 the image was seized during evening devotions and shattered into some 200 fragments, about 165 of them from the body. It was restored at the Museu de Arte de São Paulo (MASP) by Maria Helena Chartuni between 28 June and 31 July 1978 and returned to Aparecida.",
+      "value": "On 16 May 1978 the image was seized during the 8 p.m. Mass and shattered into some 200 fragments, about 165 of them from the body. It was restored at the Museu de Arte de São Paulo (MASP) by Maria Helena Chartuni between 28 June and 31 July 1978 and returned to Aparecida.",
       "sources": [
         "spinfoco-restauro",
         "wiki-ns-aparecida"
@@ -119,10 +122,10 @@
       "year": 1717,
       "date": "1717-10",
       "dateVerified": false,
-      "dateNote": "No day is attested in any source, and the year itself is an inference. The earliest surviving account (August 1757) opens 'No ano de 1719, pouco mais ou menos' — 'in the year 1719, more or less'; 1717 is the historians' correction, fixed by Pe. Júlio Brustoloni CSsR (1979) from the Count of Assumar's documented passage through Guaratinguetá in October 1717. The Santuário says 'second fortnight of October'; Souza, citing Pasin, says 17 October; the feast date of 12 October is a twentieth-century liturgical and civil convention, not an attestation.",
+      "dateNote": "No day is attested in any source, and the year itself is an inference. The earliest surviving account (August 1757) opens 'No ano de 1719, pouco mais ou menos' — 'in the year 1719, more or less'; 1717 is the historians' correction, fixed by Pe. Júlio Brustoloni CSsR (1979) from the Count of Assumar's documented passage through Guaratinguetá in October 1717. The Santuário says 'second fortnight of October'; Souza says 17 October without citing a source for the day; the feast date of 12 October is a twentieth-century liturgical and civil convention, not an attestation.",
       "place": "Porto de Itaguaçu, Paraíba do Sul, Guaratinguetá, Brazil",
       "title": "REPORTED: three fishermen net a headless image, then its head, in the Paraíba do Sul",
-      "text": "According to the account the Church treats as official, the town council of Guaratinguetá orders fish for the passage of Dom Pedro de Almeida, Count of Assumar, newly appointed governor en route to Minas Gerais. Three fishermen — Domingos Martins Garcia, João Alves and Filipe Pedroso — work a fishless stretch of the Paraíba do Sul until João Alves's drag-net brings up the body of an image of Our Lady of the Conception, without the head; a later cast brings up the head, and abundant fishing follows. Recorded here as a REPORTED event: the finding of a man-made statue, not an apparition — nothing in this case ever called for a discernment judgment, and no Church authority has ever issued one.",
+      "text": "According to the account the Church treats as official, the town council of Guaratinguetá orders fish for the passage of Dom Pedro de Almeida, Count of Assumar, newly appointed governor en route to Minas Gerais. Three fishermen — Domingos Martins Garcia, João Alves and Filipe Pedroso — work a fishless stretch of the Paraíba do Sul until João Alves's drag-net brings up the body of an image of Our Lady of the Conception, without the head; a later cast brings up the head, and abundant fishing follows. Recorded here as a REPORTED event: the finding of a man-made statue, not an apparition. The same account also reports prodigies around the image in the years that followed, with witnesses in a 'summary without sentence'; no judgment by a Church authority was found in the sources read here.",
       "sources": [
         "souza-annales-2017",
         "gazeta-relato",
@@ -186,48 +189,98 @@
       "year": 1834,
       "date": "1834",
       "dateVerified": false,
-      "dateNote": "Single-source (Wikipédia-pt); day not established.",
+      "dateNote": "The start is disputed: Wikipédia-pt gives 1834, while other accounts give 1844. No day is established.",
+      "dateClaims": [
+        {
+          "year": 1834,
+          "by": "Wikipédia-pt, for the start of work",
+          "sources": [
+            "wiki-ns-aparecida",
+            "wiki-catedral-basilica"
+          ]
+        },
+        {
+          "year": 1844,
+          "by": "The Santuário's history, which says the chapel was then at risk of collapse and a new church was decided on; Peters also dates the start of building to 1844",
+          "sources": [
+            "a12-historia-1717",
+            "peters-2012"
+          ]
+        }
+      ],
       "place": "Aparecida, Brazil",
       "title": "Construction of a larger church — the future Basílica Velha — begins",
       "text": "Work begins on a larger church on the Morro dos Coqueiros to replace the 1745 chapel, as the pilgrimage outgrows it. The building, inaugurated in 1888, is the church later titled minor basilica in 1908 and known today as the Basílica Velha.",
       "sources": [
-        "wiki-ns-aparecida"
+        "wiki-ns-aparecida",
+        "a12-historia-1717",
+        "peters-2012"
       ]
     },
     {
       "year": 1868,
-      "date": "1868",
+      "date": "1868-12-08",
       "dateVerified": false,
-      "dateNote": "Year per Wikipédia-pt and the Santuário's coronation retrospective; day not established in the sources reached, and the visit details rest on devotional tellings.",
+      "dateNote": "Wikipédia-pt, the Santuário's history and Santos all place the visit at the feast of 8 December 1868. No primary record of it was opened here; Santos mentions a short newspaper notice.",
       "place": "Aparecida, Brazil",
       "title": "Princess Isabel's first visit",
-      "text": "Princess Isabel, heiress to the Brazilian throne, visits the shrine for the first time; the devotional tradition associates the visit with her promise of a crown for the image. Her documented donation comes with the second visit, in 1888.",
+      "text": "Princess Isabel, heiress to the Brazilian throne, visits the shrine for the first time. The accounts differ on what followed: Wikipédia-pt says she promised a crown for the image, the Santuário's history says she gave a mantle, and the Redemptorist superior Gebardo Wiggermann, as reported by Santos, places the gift of the crown itself at this visit.",
       "sources": [
         "wiki-ns-aparecida",
-        "a12-coroacao-120"
+        "a12-historia-1800",
+        "santos-2013"
       ]
     },
     {
       "year": 1888,
       "date": "1888-11-06",
-      "dateVerified": true,
+      "dateVerified": false,
+      "dateNote": "The day placed here is Wikipédia-pt's and is not verified. Santos says historical documents attest two visits by the princess, in 1868 and 1884; he does not list one in 1888.",
+      "dateClaims": [
+        {
+          "year": 1868,
+          "by": "Fr Gebardo Wiggermann, Redemptorist superior, who placed the gift at the visit of 8 December 1868, as reported by Santos",
+          "sources": [
+            "santos-2013"
+          ]
+        },
+        {
+          "year": 1884,
+          "by": "The Santuário's history page, which has the princess give the crown on her second visit",
+          "sources": [
+            "a12-historia-1800"
+          ]
+        },
+        {
+          "year": 1888,
+          "by": "Wikipédia-pt, which gives 6 November 1888; the shrine's own magazine also gives 1888",
+          "sources": [
+            "wiki-ns-aparecida",
+            "a12-coroacao-120"
+          ]
+        }
+      ],
       "place": "Aparecida, Brazil",
-      "title": "Princess Isabel donates the gold crown and the blue mantle",
-      "text": "On her second visit, Princess Isabel donates a crown of gold and gems and a blue mantle for the image — the crown used in the canonical coronation of 1904 and the iconography carried ever since. The donation comes months after the Lei Áurea and months before the fall of the monarchy.",
+      "title": "Princess Isabel's gold crown for the image (reported; date disputed)",
+      "text": "Princess Isabel is said to have given the image the gold crown set with gems that was used in the canonical coronation of 1904. The accounts disagree on when. Santos, who searched the newspapers of the time, found no document attesting the gift, and notes that the princess's diary does not mention it. The mantle is dated separately: the Santuário's history puts it in 1868, Wikipédia-pt in 1888 with the crown.",
       "sources": [
+        "santos-2013",
+        "a12-historia-1800",
         "wiki-ns-aparecida",
         "a12-coroacao-120"
       ]
     },
     {
       "year": 1888,
-      "date": "1888-12-08",
+      "date": "1888",
       "dateVerified": false,
-      "dateNote": "Single-source (Wikipédia-pt).",
+      "dateNote": "24 June or 8 December 1888. The Santuário's history gives 24 June. So does Brustoloni, from the chapel's accounts, as reported by Peters, who adds that both days were celebrated that year and that December was the yearly feast. Wikipédia-pt gives 8 December.",
       "place": "Aparecida, Brazil",
       "title": "The new church — the Basílica Velha — is solemnly inaugurated",
-      "text": "The larger church begun in 1834 is solemnly inaugurated on the feast of the Immaculate Conception, per Wikipédia-pt. It serves as the devotion's principal church until the new basilica of the twentieth century.",
+      "text": "The larger church is solemnly inaugurated by Dom Lino Deodato, Bishop of São Paulo, according to the Santuário's history. It serves as the devotion's principal church until the new basilica of the twentieth century.",
       "sources": [
+        "a12-historia-1800",
+        "peters-2012",
         "wiki-ns-aparecida"
       ]
     },
@@ -259,12 +312,13 @@
       "year": 1903,
       "date": "1903-12-21",
       "dateVerified": false,
-      "dateNote": "Single-source (A12). That the grant came from the Chapter of St Peter's Basilica — the body historically competent for canonical coronations — rather than from a papal decree proper is period-typical but rests on the Santuário's account alone here; some accounts say 'Pius X signed the decree'. The grant is said to have reached Aparecida on 4 February 1904.",
+      "dateNote": "The dates are single-source (A12). That the grant came by decree of the Chapter of St Peter's Basilica is stated in Pius XI's apostolic letter of 16 July 1930; some accounts say instead that 'Pius X signed the decree'.",
       "place": "Rome",
-      "title": "The coronation is granted (per the Santuário's account, by the Chapter of St Peter's)",
-      "text": "Under Pius X, the canonical coronation of the image is granted — per the Santuário's account, by decree of the Chapter of St Peter's Basilica dated 21 December 1903, received at Aparecida on 4 February 1904. The act authorizes an honour for an image; it makes no finding about the finding.",
+      "title": "The coronation is granted by the Chapter of St Peter's",
+      "text": "Under Pius X, the canonical coronation of the image is granted by decree of the Chapter of St Peter's Basilica. The Santuário's account dates the decree 21 December 1903 and its arrival at Aparecida 4 February 1904. The act authorizes an honour for an image; it makes no finding about the finding.",
       "sources": [
-        "a12-coroacao-120"
+        "a12-coroacao-120",
+        "aas-23-1931"
       ]
     },
     {
@@ -273,7 +327,7 @@
       "dateVerified": true,
       "place": "Aparecida, Brazil",
       "title": "Canonical coronation of the image",
-      "text": "Dom José de Camargo Barros, Bishop of São Paulo, crowns the image with Princess Isabel's 1888 crown, before a crowd the accounts put at some 15,000 faithful and twelve to fourteen bishops (the counts vary). Devotional secondaries assert the presence of President Rodrigues Alves, which the Santuário's main account does not mention, and accounts differ over who presided (the nuncio) versus who crowned (Camargo Barros); the dataset records the differences. A canonical coronation honours a venerated image — it presupposes the devotion and adjudicates nothing.",
+      "text": "Dom José de Camargo Barros, Bishop of São Paulo, crowns the image with the crown said to be Princess Isabel's gift, before a crowd the accounts put at some 15,000 faithful and twelve to fourteen bishops (the counts vary). Devotional secondaries assert the presence of President Rodrigues Alves, which the Santuário's main account does not mention, and accounts differ over who presided (the nuncio) versus who crowned (Camargo Barros); the dataset records the differences. A canonical coronation honours a venerated image — it presupposes the devotion and adjudicates nothing.",
       "sources": [
         "a12-coroacao-120",
         "a12-historia-1900"
@@ -284,8 +338,8 @@
       "date": "1908-04-29",
       "dateVerified": true,
       "place": "Aparecida, Brazil",
-      "title": "Pius X grants the old church the title of minor basilica — the first in Brazil",
-      "text": "The church of Aparecida receives the title of Basílica Menor, the first in Brazil, with the solemn proclamation on site on 5 September 1909. A basilica title is an honour for a building and its worship; like every act in this chronology, it is about an object — here, a church — and not about an event.",
+      "title": "Pius X grants the old church the title of minor basilica",
+      "text": "The church of Aparecida receives the title of Basílica Menor, with the solemn proclamation on site on 5 September 1909. A basilica title is an honour for a building and its worship; like every act in this chronology, it is about an object — here, a church — and not about an event.",
       "sources": [
         "a12-historia-1900",
         "wiki-ns-aparecida"
@@ -295,11 +349,12 @@
       "year": 1930,
       "date": "1930-07-16",
       "dateVerified": true,
-      "dateNote": "The date and content are consistent across academic and official sources, but the decree itself is held offline in the Aparecida curia archive ('papéis avulsos', per Pasin as cited by Souza) and no online primary text has been located; it should be checkable in Acta Apostolicae Sedis 22 (1930) — a library task still open.",
+      "dateNote": "The text is published in Acta Apostolicae Sedis 23 (1931), pp. 7–8, dated 16 July 1930 and signed by Cardinal Pacelli as Secretary of State. It is usually called a decree; its form is an apostolic letter. Souza, through Pasin, cites a copy in the Aparecida curia archive.",
       "place": "Rome",
       "title": "Pius XI declares Our Lady Aparecida principal Patroness of Brazil",
-      "text": "By papal decree of 16 July 1930, at the request of Cardinal Sebastião Leme — who had floated the title at the September 1929 Marian Congress, per the Santuário's account — Pius XI declares Nossa Senhora da Conceição Aparecida principal Patroness of Brazil, with all liturgical privileges. A patronage decree regulates a nation's devotion; it presupposes the cult and makes no finding about 1717.",
+      "text": "By an apostolic letter of 16 July 1930, Pius XI declares Our Lady of the Conception, under the title Aparecida, principal Patroness of all Brazil, with the liturgical privileges and honours customary for the principal patrons of places. The letter says that the Archbishop of Rio de Janeiro and the other bishops of Brazil had asked for it. That archbishop, Cardinal Sebastião Leme, had put the title forward at the September 1929 Marian Congress, per the Santuário's account. A patronage decree regulates a nation's devotion; it presupposes the cult and makes no finding about 1717.",
       "sources": [
+        "aas-23-1931",
         "souza-annales-2017",
         "a12-padroeira",
         "a12-historia-1900"
@@ -325,6 +380,7 @@
       "title": "Foundation stone of the new basilica",
       "text": "The foundation stone of a vastly larger new basilica is laid. The Santuário's own history records that the stone was stolen that same night and re-laid in August 1954 — an anecdote resting on the shrine's telling alone.",
       "sources": [
+        "a12-historia-1900",
         "a12-santuario-construcao"
       ]
     },
@@ -334,10 +390,11 @@
       "dateVerified": true,
       "place": "Aparecida, Brazil",
       "title": "Effective construction of the new basilica begins",
-      "text": "Construction of the new basilica begins in earnest to the design of Benedito Calixto de Jesus Neto: a Greek cross of 188 × 183 m, a 70 m dome, a 109 m tower, some 23,000 m² of interior and a capacity of 30,000. The building will take decades; pilgrims begin using the unfinished nave in 1959.",
+      "text": "Construction of the new basilica begins in earnest to the design of Benedito Calixto de Jesus Neto: a Greek cross with a 70 m dome. Wikipédia-pt gives 188 × 183 m, a 109 m tower, some 23,000 m² of interior and room for more than 30,000 people; Souza gives 173 × 168 m and 45,000 people. The building will take decades; pilgrims begin using the unfinished nave in 1959.",
       "sources": [
         "a12-santuario-construcao",
-        "wiki-catedral-basilica"
+        "wiki-catedral-basilica",
+        "souza-annales-2017"
       ]
     },
     {
@@ -383,7 +440,7 @@
       "dateVerified": true,
       "place": "Aparecida, Brazil",
       "title": "The image is seized and shattered",
-      "text": "During evening devotions, Rogério Marcos de Oliveira, aged 19, seizes the image from its niche; in the struggle it falls and shatters into some 200 fragments, about 165 of them from the body. Characterizations of the perpetrator — 'Protestant iconoclast', accounts of his motives and later fate — vary across sources and are theirs, not this dataset's.",
+      "text": "During communion at the 8 p.m. Mass, in a two-minute blackout, Rogério Marcos de Oliveira, aged 19, takes the image from its niche. The head comes off and shatters on the church floor; the body falls in the street when a guard catches him by the arm. Some 200 fragments are later counted, about 165 of them from the body. This is São Paulo In Foco's account; Wikipédia-pt places the seizure after the day's last Mass. Characterizations of the perpetrator — 'an iconoclast' in the first, 'an evangelical' in the second — are the sources', not this dataset's.",
       "sources": [
         "spinfoco-restauro",
         "wiki-ns-aparecida"
@@ -418,7 +475,7 @@
       "dateVerified": true,
       "place": "Aparecida, Brazil",
       "title": "John Paul II consecrates the new basilica",
-      "text": "On the first papal visit to the shrine, John Paul II consecrates the new basilica — 'I come, therefore, to consecrate this Basilica', his homily says — and the building receives the title of minor basilica. The homily retells the finding of 1717 and recalls the 1978 breakage and restoration. A consecration dedicates a building for worship; the pope's retelling of the tradition is a devotional act, not a historical finding.",
+      "text": "On the first papal visit to the shrine, John Paul II consecrates the new basilica — 'I come, therefore, to consecrate this Basilica', his homily says — and the building receives the title of minor basilica. The homily retells the finding of 1717 and says the image was broken 'as a result of a regrettable accident'; it does not mention the restoration. A consecration dedicates a building for worship; the pope's retelling of the tradition is a devotional act, not a historical finding.",
       "sources": [
         "jpii-1980-homily",
         "wiki-catedral-basilica"
@@ -457,9 +514,10 @@
       "dateVerified": true,
       "place": "Aparecida, Brazil",
       "title": "Francis celebrates Mass at the shrine during World Youth Day Rio",
-      "text": "In his first international journey, Francis comes to Aparecida during World Youth Day Rio, celebrates Mass in the basilica, recalls the fishermen of the tradition and the 2007 conference at which he had led the drafting committee, and entrusts his pontificate to Our Lady of Aparecida.",
+      "text": "In his first international journey, Francis comes to Aparecida during World Youth Day Rio and celebrates Mass at the shrine. His homily recalls the fishermen of the tradition and the 2007 conference, which he says he 'witnessed at first hand', and asks Mary for the success of World Youth Day. In his 2017 video message he says that on this visit he entrusted his pontificate to Our Lady.",
       "sources": [
-        "francis-2013-homily"
+        "francis-2013-homily",
+        "francis-2017-message"
       ]
     },
     {
@@ -492,7 +550,7 @@
       "dateVerified": true,
       "place": "Aparecida, Brazil",
       "title": "The tercentenary: Francis's video message to Brazil",
-      "text": "On the conventional feast, the tercentenary of the finding is celebrated at the National Shrine, with Cardinal Giovanni Battista Re presiding as pontifical delegate and a video message from Francis to the Brazilian people — 'confiando-lhe o meu pontificado', entrusting his pontificate to the Patroness once more. Wikipédia-pt puts the jubilee year's visitors at about 13 million.",
+      "text": "On the conventional feast, the tercentenary of the finding is celebrated at the National Shrine, with Cardinal Giovanni Battista Re presiding as pontifical delegate and a video message from Francis to the Brazilian people. In it he recalls praying at the shrine in 2013, 'confiando-lhe o meu pontificado' — entrusting his pontificate to Our Lady. Wikipédia-pt puts the jubilee year's visitors at about 13 million.",
       "sources": [
         "francis-2017-message",
         "wiki-catedral-basilica"
@@ -515,8 +573,7 @@
       "role": "Vicar of Guaratinguetá; author of the 'Notícia da Aparição da Imagem da Senhora' (August 1757) in the parish's Primeiro Livro do Tombo — the earliest surviving continuous account of the finding, and the text every later telling depends on",
       "country": "Brazil",
       "sources": [
-        "lopes-anpuh-2016",
-        "souza-annales-2017"
+        "lopes-anpuh-2016"
       ]
     },
     {
@@ -540,10 +597,12 @@
     },
     {
       "name": "Princess Isabel",
-      "role": "Heiress to the Brazilian throne; visited the shrine in 1868 and again on 6 November 1888, donating the gold-and-gems crown and blue mantle used in the 1904 canonical coronation",
+      "role": "Heiress to the Brazilian throne; visited the shrine in 1868 and on a second occasion dated 1884 or 1888. The crown used in the 1904 canonical coronation is said to be her gift, but the accounts disagree on the date and Santos found no document attesting it",
       "dates": "1846–1921",
       "country": "Brazil",
       "sources": [
+        "santos-2013",
+        "a12-historia-1800",
         "wiki-ns-aparecida",
         "a12-coroacao-120"
       ]
@@ -586,7 +645,7 @@
     },
     {
       "name": "Pe. Júlio J. Brustoloni, CSsR",
-      "role": "Redemptorist historian of the shrine; his 'História de Nossa Senhora da Conceição Aparecida' (1979) is the scholarly baseline for the 1717 dating — correcting the 1757 account's '1719, more or less' from the Count of Assumar's itinerary — and for the documentation of the fishermen in parish registers. He is nearly every secondary account's ultimate source, and consulting his book directly is this project's open task",
+      "role": "Redemptorist historian of the shrine; his 'A Senhora da Conceição Aparecida: História da Imagem, da Capela e das Romarias' (1979) is the scholarly baseline for the 1717 dating — correcting the 1757 account's '1719, more or less' from the Count of Assumar's itinerary — and for the documentation of the fishermen in parish registers. He is nearly every secondary account's ultimate source, and consulting his book directly is this project's open task",
       "country": "Brazil",
       "sources": [
         "lopes-anpuh-2016",
@@ -640,7 +699,7 @@
       "name": "CNBB — Conferência Nacional dos Bispos do Brasil",
       "founded": "1952",
       "place": "Brasília, Brazil",
-      "relation": "The Brazilian bishops' conference. The episcopate's collective devotion to Aparecida predates it — the 1901 coronation petition was the bishops' act half a century before the conference existed — and the CNBB continued the line: it declared the basilica the National Shrine (1983 or 1984; the primary act is unlocated), and its news service documents the 2017 golden rose. A conference honours and organizes a devotion; it issues no discernment judgment here, and none exists to issue.",
+      "relation": "The Brazilian bishops' conference. The episcopate's collective devotion to Aparecida predates it — the 1901 coronation petition was the bishops' act half a century before the conference existed — and the CNBB continued the line: it declared the basilica the National Shrine (1983 or 1984; the primary act is unlocated), and its news service documents the 2017 golden rose. A conference honours and organizes a devotion; no discernment judgment by it was found in the sources read here.",
       "sources": [
         "cnbb-rosa-2017",
         "wiki-catedral-basilica",
@@ -662,11 +721,11 @@
     "note": "'Aparecida' does a lot of work in Portuguese and in Church documents — it can name an image, a devotion, a shrine, a see, a city and a conference document. The distinctions below are the ones most often flattened.",
     "items": [
       {
-        "title": "Not an apparition case — and the discernment Norms do not even apply",
-        "text": "Nothing 'appeared' at Aparecida except a statue in a fisherman's net: 'Aparecida' names the image, not a vision, and in three centuries no apparition, locution or other phenomenon has been reported for any authority to judge. There is therefore no discernment judgment anywhere in this case, and none is missing. The Dicastery for the Doctrine of the Faith's 'Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena' (17 May 2024) govern alleged supernatural phenomena — and the finding of a man-made image is not one, so the Norms have nothing to bite on here. Their art. 23, which states that as a rule neither bishops nor conferences nor the Dicastery declare such phenomena supernatural even in genuine cases, applies a fortiori: a chronology that reported a 'Church approval of the apparition of Aparecida' would be misreporting both this case and the Church's own rules.",
+        "title": "Not an apparition case — but prodigies were reported, and the witness summary had no sentence",
+        "text": "Nothing 'appeared' at Aparecida except a statue in a fisherman's net: 'Aparecida' names the image, not a vision. Prodigies were reported around the image, however. The 1757 'Notícia' tells of two candles that went out and were suddenly alight again with no one's help, of tremors in the niche and on the altar, and of loud noises inside the chest where the image was kept. It ends: 'Os prodígios desta imagem foram autenticados por testemunhas que se acham no sumário sem sentença' — the prodigies of this image were authenticated by witnesses who are found in the summary without sentence. The account therefore says that testimony had been gathered and that no judgment had followed. No later judgment was found in the sources read here. The summary itself has not been seen, and what became of it is not known here. The Dicastery for the Doctrine of the Faith's 'Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena' (17 May 2024) concern alleged supernatural phenomena; the finding of a man-made image is not one, though prodigies like those of 1757 are claims of that kind. No. 23 of their Part I says that, as a rule, neither the Diocesan Bishop, nor the Episcopal Conferences, nor the Dicastery will declare such phenomena to be of supernatural origin. A chronology that reported a 'Church approval of the apparition of Aparecida' would be misreporting both this case and the Church's own rules.",
         "sources": [
-          "ddf-norms-2024",
-          "souza-annales-2017"
+          "gazeta-relato",
+          "ddf-norms-2024"
         ]
       },
       {
@@ -680,7 +739,7 @@
       },
       {
         "title": "The earliest account is from 1757, says '1719, more or less', and names no day",
-        "text": "The devotion's own literature states the finding as 'October 1717' and the calendar says 12 October. What the record supports is narrower: the earliest surviving continuous account was written in August 1757 — forty years after the event — and opens 'No ano de 1719, pouco mais ou menos'; the year 1717 is a historians' inference from the Count of Assumar's documented itinerary; and no source attests a day, with the shrine saying 'second fortnight of October', one scholar's chain saying 17 October, and 12 October fixed by twentieth-century liturgical and civil acts, most visibly Law 6.802/1980. The date on the calendar is a convention honouring an event, not a record of it.",
+        "text": "The devotion's own literature states the finding as 'October 1717' and the calendar says 12 October. What the record supports is narrower: the earliest surviving continuous account was written in August 1757 — forty years after the event — and opens 'No ano de 1719, pouco mais ou menos'; the year 1717 is a historians' inference from the Count of Assumar's documented itinerary; and no source attests a day, with the shrine saying 'second fortnight of October', one scholar saying 17 October without citing a source for the day, and 12 October fixed by twentieth-century liturgical and civil acts, most visibly Law 6.802/1980. The date on the calendar is a convention honouring an event, not a record of it.",
         "sources": [
           "gazeta-relato",
           "lopes-anpuh-2016",
@@ -716,12 +775,20 @@
       "publisherNote": "The shrine's own account of the finding and the eighteenth century — official-devotional, the devotion's voice about itself. Primary for what the Santuário asserts; never treated as independent corroboration."
     },
     {
+      "id": "a12-historia-1800",
+      "title": "História de Nossa Senhora Aparecida — 1800",
+      "url": "https://a12.com/santuario/historia-de-nossa-senhora-aparecida/ano-1800/",
+      "publisher": "Santuário Nacional / A12",
+      "type": "web",
+      "publisherNote": "The shrine's own account of the nineteenth century — official-devotional. Dates the mantle to 1868, the crown to 1884 and the inauguration of the old church to 24 June 1888."
+    },
+    {
       "id": "a12-historia-1900",
       "title": "História de Nossa Senhora Aparecida — 1900",
       "url": "https://www.a12.com/santuario/historia-de-nossa-senhora-aparecida-1900",
       "publisher": "Santuário Nacional / A12",
       "type": "web",
-      "publisherNote": "The shrine's own account of the twentieth-century honours — official-devotional. Sole source for the 1929 Leme proposal; used with academic cross-checks for 1904, 1908 and 1931."
+      "publisherNote": "The shrine's own account of the twentieth-century honours — official-devotional. Sole source for the 1929 Leme proposal and for the stolen foundation stone; used with academic cross-checks for 1904, 1908 and 1931."
     },
     {
       "id": "a12-santuario-construcao",
@@ -729,7 +796,7 @@
       "url": "https://www.a12.com/santuario/santuario-nacional-de-nossa-senhora-aparecida",
       "publisher": "Santuário Nacional / A12",
       "type": "web",
-      "publisherNote": "The shrine's construction history — official-devotional. Sole source for the foundation-stone story; the page that dates the National Shrine declaration 1983 against most secondaries' 1984. Carries the Santuário's 'largest Marian shrine in the world' self-description, always attributed here."
+      "publisherNote": "The shrine's construction history — official-devotional. The page that dates the National Shrine declaration 1983 against most secondaries' 1984. Carries the Santuário's 'largest Marian shrine in the world' self-description, always attributed here."
     },
     {
       "id": "a12-coroacao-120",
@@ -737,7 +804,7 @@
       "url": "https://www.a12.com/familiadosdevotos/revistadeaparecida/ha-120-anos-nossa-senhora-aparecida-recebeu-a-coroacao-pontificia",
       "publisher": "Revista de Aparecida / A12",
       "type": "web",
-      "publisherNote": "The shrine's magazine on the 1904 coronation — official-devotional, and the sole source for the 1901 petition details and the 21 December 1903 grant by the Chapter of St Peter's."
+      "publisherNote": "The shrine's magazine on the 1904 coronation — official-devotional, and the sole source for the 1901 petition details and for the date, 21 December 1903, of the grant by the Chapter of St Peter's."
     },
     {
       "id": "a12-rosa-paulovi",
@@ -769,7 +836,7 @@
       "url": "https://faje.edu.br/periodicos/index.php/annales/article/download/3864/3928/12867",
       "publisher": "Ney de Souza — Annales, FAJE, Belo Horizonte, v. 2, n. 4, 2017",
       "type": "academic",
-      "publisherNote": "Peer academic article by a PUC-SP church historian — the strongest single source reached for this dataset; quotes the Livro do Tombo text in full and carries the 1930–31 patronage sequence with citations to Pasin and Brustoloni."
+      "publisherNote": "Peer academic article by a PUC-SP church historian — the strongest single source reached for this dataset; quotes an excerpt of the Livro do Tombo text and carries the 1930–31 patronage sequence, citing Pasin."
     },
     {
       "id": "lopes-anpuh-2016",
@@ -778,6 +845,22 @@
       "publisher": "André Camargo Lopes — Anais do XXIII Encontro Estadual de História, ANPUH-SP, 2016",
       "type": "academic",
       "publisherNote": "Conference paper; carries the Brustoloni citations this dataset leans on for the 1757 'Notícia', the image's material description and the fishermen's documentation in parish registers. Served over plain http."
+    },
+    {
+      "id": "peters-2012",
+      "title": "Nossa Senhora Aparecida no discurso da Igreja Católica no Brasil (1854–1904)",
+      "url": "https://repositorio.ufjf.br/jspui/bitstream/ufjf/1648/1/joseleandropeters.pdf",
+      "publisher": "José Leandro Peters — master's dissertation, Universidade Federal de Juiz de Fora, 2012",
+      "type": "academic",
+      "publisherNote": "Master's dissertation in history. Used here for the building and inauguration of the old church, including Brustoloni's argument for 24 June 1888, which it reports."
+    },
+    {
+      "id": "santos-2013",
+      "title": "O enegrecimento da Padroeira do Brasil: religião, racismo e identidade (1854–2004)",
+      "url": "https://www.editorapontocom.com.br/livro/14/14-lourival-santos.pdf",
+      "publisher": "Lourival dos Santos — Editora Pontocom, Salvador, 2013",
+      "type": "academic",
+      "publisherNote": "Academic book. Pages 70–71 discuss Princess Isabel's visits of 1868 and 1884 and report that no document attesting the gift of the crown was found."
     },
     {
       "id": "gazeta-relato",
@@ -860,6 +943,14 @@
       "publisherNote": "Brazil's state news agency — secular coverage of the 2017 tercentenary acts."
     },
     {
+      "id": "aas-23-1931",
+      "title": "Litterae Apostolicae: B. M. V. Immaculata sub titulo «Apparecida» principalis Patrona Brasiliae constituitur (16 July 1930) — Acta Apostolicae Sedis 23 (1931), pp. 7–8",
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-23-1931-ocr.pdf",
+      "publisher": "vatican.va — Holy See",
+      "type": "official",
+      "publisherNote": "The act itself, in Latin: Pius XI's apostolic letter naming the patroness of Brazil. It also states that the image was crowned by decree of the Chapter of St Peter's."
+    },
+    {
       "id": "jpii-1980-homily",
       "title": "Homily at the Mass in the Basilica of Aparecida, 4 July 1980",
       "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/1980/documents/hf_jp-ii_hom_19800704_aparecida-brazil.html",
@@ -889,7 +980,7 @@
       "url": "https://www.vatican.va/content/francesco/pt/messages/pont-messages/2017/documents/papa-francesco_20171012_videomessaggio-popolo-brasiliano.html",
       "publisher": "vatican.va — Holy See",
       "type": "official",
-      "publisherNote": "The act itself: Francis's tercentenary video message — primary for its date and words, including the renewed entrustment of his pontificate."
+      "publisherNote": "The act itself: Francis's tercentenary video message — primary for its date and words, including his recollection of entrusting his pontificate at the shrine in 2013."
     },
     {
       "id": "ddf-norms-2024",
@@ -897,7 +988,7 @@
       "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_en.html",
       "publisher": "Dicastery for the Doctrine of the Faith, Holy See",
       "type": "official",
-      "publisherNote": "The Church's current procedure for judging reported supernatural phenomena. Cited here for the rule it states — and for the fact that it does not apply: the finding of a man-made image is not an alleged supernatural phenomenon, so this case has no discernment file for these Norms to govern."
+      "publisherNote": "The Church's current procedure for judging reported supernatural phenomena. Cited here for the rule in no. 23 of its Part I. The finding of a man-made image is not an alleged supernatural phenomenon; no ruling under these Norms on the prodigies reported in 1757 was found in the sources read here."
     }
   ]
 }

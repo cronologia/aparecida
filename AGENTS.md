@@ -285,18 +285,19 @@ cite it or flag it; attribute, don't assert; sources span the spectrum by
 design; time-sensitive statuses are dated; testimony is a perspective, not a
 fact source. On top of them, this repo's own rules:
 
-1. **Honours are not findings — and this repo has only honours.** There is
-   no apparition and no discernment judgment anywhere in this case: what was
-   found in 1717 was a statue, and every Church act in the chronology
+1. **Honours are not findings.** No apparition is reported in this case: what
+   was found in 1717 was a statue, and every Church act in the chronology
    (coronation 1904, basilica titles 1908/1980, patronage 1930, golden roses
    1967/2007/2017, consecrations 1931/1980) honours or regulates a devotion.
    Record each act as an act about a named object — an image, a church, a
    nation's patronage — and never sum them into a verdict. **This repo
-   deliberately declares no `approvalLadder`**: there is no discernment case
-   to ladder, and adding one would manufacture the very misreading the
-   dataset exists to prevent (core ADR-0007; the DDF's 2024 *Norms* govern
-   alleged supernatural phenomena, which a netted statue is not —
-   `ddf-norms-2024`).
+   deliberately declares no `approvalLadder`**: the recorded acts are honours,
+   and laddering them would manufacture the very misreading the dataset exists
+   to prevent (core ADR-0007). Do not write that nothing was ever reported,
+   though: the 1757 *Notícia* reports prodigies around the image and witnesses
+   "no sumário sem sentença" (`gazeta-relato`). One line about a document
+   nobody here has seen is not enough for a rung; say that no judgment was
+   found in the sources read, not that none could exist.
 2. **Carry the attestation gap everywhere the date appears.** The earliest
    surviving account is from August 1757 (~40 years after the event) and
    says "1719, pouco mais ou menos"; 1717 is a historians' inference from
@@ -305,14 +306,15 @@ fact source. On top of them, this repo's own rules:
    statement; do not let new prose assert "12 October 1717" in site voice.
 3. **A12 is the devotion's official voice, not corroboration.** Anything
    resting on the Santuário's media operation alone (the 1901 petition
-   details, the 1903 Chapter grant, the 1967 rose logistics, the
+   details, the date of the 1903 Chapter grant, the 1967 rose logistics, the
    foundation-stone story) stays labeled official-devotional and flagged.
 4. **Record the tangles, don't resolve them**: 1743-vs-1757 earliest-text
    attribution; 1983-vs-1984 National Shrine declaration; the 1978 return
    date. Each carries a `dateNote` naming the disagreement.
-5. **The 1930 decree text is offline** (Aparecida curia archive); cite the
-   date and content to the academic account, and keep the AAS 22 (1930)
-   library check open rather than linking a paraphrase as the act.
+5. **The 1930 decree is AAS 23 (1931), pp. 7–8** (`aas-23-1931`), an apostolic
+   letter dated 16 July 1930. Cite the act itself, not a paraphrase. In
+   Portuguese write *padroeira* or *título de padroeira*, never *padroado*,
+   which is the Crown's right over the Church.
 
 **If this project derives a searchable corpus** from PDFs, captions or scans,
 it ships a test beside the corpus asserting its SHAPE — nothing ending
