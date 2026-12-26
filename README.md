@@ -11,15 +11,17 @@ Published site: <https://cronologia.github.io/aparecida/> (en / es / pt).
 
 ## Posture
 
-**Honours are not findings.** There is no apparition in this case and no
-discernment judgment anywhere in it: what was found in 1717 was a statue —
+**Honours are not findings.** No apparition is reported in this case: what
+was found in 1717 was a statue —
 *Aparecida* names the image, not a vision — and every Church act in this
 chronology (the 1904 canonical coronation, the 1908 and 1980 basilica titles,
 the 1930 patronage decree, three golden roses, the 1931 and 1980
 consecrations) honours or regulates a devotion. Each act is recorded as an
 act about a named object — an image, a church, a nation's patronage — and
 the dataset never adds them up into a verdict. This repo deliberately ships
-**no `approvalLadder`**: there is no discernment case to ladder.
+**no `approvalLadder`**: the recorded acts are honours. The earliest account
+does report prodigies around the image, with witnesses in a "summary without
+sentence"; no judgment on them was found in the sources read here.
 
 The dating is the dataset's spine of honesty:
 
